@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela inicial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topo">
+        <h2>Painel do Professor</h2>
+        <button class="sair" onclick="sair()">Sair</button>
+    </nav>
+
+    <div class="container">
+        <div class="barra-acoes">
+            <h3>Turmas Cadastradas</h3>
+            <button class="botao-principal" onclick="document.getElementById('janelaTurma').classList.remove('escondido')">Adicionar Turma</button>
+        </div>
+
+        <section id="listaTurmas" class="grade-cards"></section>
+    </div>
+
+    <div id="janelaTurma" class="fundo-modal escondido">
+        <div class="caixa-modal">
+            <h3>Nova Turma</h3>
+            <form id="formTurma">
+                <div class="campo">
+                    <label for="nome">Nome da Turma</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: Desenvolvimento de Sistemas" required>
+                </div>
+                <input type="hidden" id="professorId" name="professorId">
+                
+                <div class="botoes-linha">
+                    <button type="submit" class="botao-principal">Salvar</button>
+                    <button type="button" class="botao-secundario" onclick="document.getElementById('janelaTurma').classList.add('escondido')">Fechar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

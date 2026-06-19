@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Sistema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="tela-centro">
+    <section class="box-login">
+        <h1>Acessar Sistema</h1>
+        <div id="msgLogin" class="msg"></div>
+        <form id="formLogin">
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+            </div>
+            
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+            
+            <button type="submit" class="botao-principal">Entrar</button>
+        </form>
+        <p class="link-rodape">Sem cadastro? <a href="cadastro.html">Criar conta</a></p>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topo">
+        <h2>Atividades - <span id="nomeTurma"></span></h2>
+        <button class="sair" onclick="sair()">Sair</button>
+    </nav>
+
+    <div class="container">
+        <div class="barra-acoes">
+            <button class="botao-pequeno" onclick="window.location.href='telaprofessor.html'">← Voltar</button>
+            <button class="botao-pequeno principal" onclick="document.getElementById('janelaAtividade').classList.remove('escondido')">+ Nova Atividade</button>
+        </div>
+
+        <section id="listaAtividades" class="grade-cards"></section>
+    </div>
+
+    <div id="janelaAtividade" class="fundo-modal escondido">
+        <div class="caixa-modal">
+            <h3>Cadastrar Atividade</h3>
+            <form id="formAtividade">
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <input type="text" id="descricao" name="descricao" placeholder="Descrição da atividade" required>
+                </div>
+                <input type="hidden" id="turmaId" name="turmaId">
+                
+                <div class="botoes-linha">
+                    <button type="submit" class="botao-principal">Salvar</button>
+                    <button type="button" class="botao-secundario" onclick="document.getElementById('janelaAtividade').classList.add('escondido')">Fechar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
